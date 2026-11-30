@@ -1,15 +1,65 @@
-# 💫 About Me:
-Hey there! 👋 I'm Ruturaj Amit Rajwade, a third-year B.Tech Computer Science Engineering student at Vivekanand Education Society's Institute of Technology (VESIT).<br><br>🎓 Passionate about technology, software development and exploring innovative ideas.<br><br>🔭 Currently working on: Building software projects, exploring backend engineering and turning ideas into practical solutions.<br><br>🤝 Looking to collaborate on: Open-source projects, innovative applications and technology-driven solutions.<br><br>🌱 Currently learning: System Design, Distributed Systems, Data Engineering, Cloud Technologies and Software Architecture.<br><br>💬 Ask me about: Java, JavaScript, Node.js, MongoDB, React Native and Software Development.<br><br>🎨 Not merely a coder, but a digital artist. I love blending logic, technology and creativity to bring ideas to life.<br><br>⚡ Fun fact: I believe code is not just about solving problems; it's also a medium to create something meaningful and beautiful.<br><br>Code with logic. Create with imagination. 🚀
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/pacman-hero-dark.svg">
+  <img alt="Ruturaj Amit Rajwade: Not merely a coder, but a Digital Artist. An arcade maze built from the last year of contributions, one pellet per day and bigger on busier days, with the name in neon over it. A demo game plays: the chomper eats its way to a power pellet (one of the busiest days) and then eats the ghosts, which are the featured repositories. 646 contributions on 142 active days; best day 30; longest streak 10 days." src="./assets/pacman-hero-light.svg" width="100%">
+</picture>
+</p>
 
+<p align="center"><b>Ruturaj Amit Rajwade</b> · Not merely a coder, but a Digital Artist.</p>
+<p align="center"><a href="https://portfolio-website-ten-self-yl8ho5d0ro.vercel.app/"><img src="./assets/links/website.svg" alt="portfolio-website-ten-self-yl8ho5d0ro.vercel.app" height="28"></a> <a href="mailto:ruturaj.rajwade@gmail.com"><img src="./assets/links/email.svg" alt="ruturaj.rajwade@gmail.com" height="28"></a> <a href="https://www.linkedin.com/in/ruturaj-rajwade-rarcoder/"><img src="./assets/links/linkedin.svg" alt="LinkedIn" height="28"></a> <a href="https://leetcode.com/u/rar2025"><img src="./assets/links/leetcode.svg" alt="LeetCode" height="28"></a></p>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ruturaj-rajwade-rarcoder) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ruturaj.rajwade@gmail.com) 
+**Player 1.** Hey there! 👋 I'm Ruturaj Amit Rajwade, a third-year B.Tech Computer Science Engineering student at Vivekanand Education Society's Institute of Technology (VESIT).
 
-# 💻 Tech Stack:
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![Neo4J](https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=RAR2025&theme=holi&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=RAR2025&theme=holi&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=RAR2025&theme=holi&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+🎓 Passionate about technology, software development and exploring innovative ideas.
 
+🔭 Currently working on: Building software projects, exploring backend engineering and turning ideas into practical solutions.
 
+🤝 Looking to collaborate on: Open-source projects, innovative applications and technology-driven solutions.
+⚡ Fun fact: I believe code is not just about solving problems; it's also a medium to create something meaningful and beautiful.
+
+Code with logic. Create with imagination. 🚀
+
+**Now playing:** System Design, Distributed Systems, Data Engineering, Cloud Technologies and Some Coffee
+
+#### Scoreboard
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/pacman-score-dark.svg">
+  <img alt="Scoreboard. Meet the ghosts, one per featured project: ECOM, Email_spam_detector, Fitness-tracker, JruExpress. High scores: 646 contributions, 142 active days, a 10-day streak, 30 on the best day (January 24), 1 stars, 11 followers, 2 years on GitHub. Bonus items, the languages: JavaScript 48%, Python 39%, CSS 7%, HTML 3%, TypeScript 1%, Java 1%." src="./assets/pacman-score-light.svg" width="100%">
+</picture>
+</p>
+
+<details>
+<summary><sub>How to read the board</sub></summary>
+
+- **The maze is your year:** one column per week of the last 12 months and one row per weekday (Sunday on top), like the contribution calendar. Every day is a pellet, bigger and brighter on busier days; a faint dot is a day off.
+- **Power pellets** are your busiest days. In the demo, the chomper eats its way to one of them and powers up.
+- **The ghosts** are your featured repos, one each. Once it's powered up, the chomper eats them, and each one pops its stars before floating home to the pen.
+- **The walls** are generated from your username and mirrored like an arcade board, so every board is different. The tunnel on Wednesdays wraps around.
+- **HUD:** the score is your contributions over the year, alongside your best day, your longest streak, and your level: years on GitHub.
+- **High scores** are your numbers, ranked the way an arcade ranks them. **Bonus items** are your languages by share of code.
+
+<sub>Artwork: original animated SVG, generated by README Templates · template: Pacman. Motion stops if your system asks for reduced motion.</sub>
+
+</details>
+
+#### The ghosts
+
+- **[ECOM](https://github.com/RAR2025/ECOM)**  
+  <sub>HTML</sub>
+- **[Email_spam_detector](https://github.com/RAR2025/Email_spam_detector)**  
+  <sub>Python</sub>
+- **[Fitness-tracker](https://github.com/RAR2025/Fitness-tracker)**  
+  <sub>Python</sub>
+- **[JruExpress](https://github.com/RAR2025/JruExpress)** ·  lightweight Express.js backend scaffolding CLI for quickly creating a clean and practical backend structure.  
+  <sub>JavaScript</sub>
+
+**Power-ups:** JavaScript · Python · CSS · HTML · TypeScript · Java
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/pacman-end-dark.svg">
+  <img alt="End card: an arcade intermission, a ghost chasing the chomper across the screen and a giant chomper chasing it back. Then the sign-off: Thanks for playing!" src="./assets/pacman-end-light.svg" width="100%">
+</picture>
+</p>
